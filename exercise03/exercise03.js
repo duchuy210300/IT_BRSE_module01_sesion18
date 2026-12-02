@@ -29,8 +29,6 @@ function showJops() {
         let checkbox = document.createElement("input");
         checkbox.type = "checkbox";
         checkbox.checked = jop.complete;
-        checkbox.setAttribute("aria-label", "Hoàn thành " + jop.name);
-
         checkbox.addEventListener("change", function () {
             jop.complete = checkbox.checked;
             li.classList.toggle("done", jop.complete);
@@ -83,7 +81,7 @@ form.addEventListener("submit", function (event) {
     let name = input.value.trim();
 
     if (name === "") {
-        alert("Vui lòng nhập tên công việc");
+        alert("Vui lòng nhập tên công việc"+"không được để trống");
         return;
     }
 
