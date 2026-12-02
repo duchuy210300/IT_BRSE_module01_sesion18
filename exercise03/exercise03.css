@@ -1,0 +1,103 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 16px;
+}
+
+.todo {
+    max-width: 720px;
+    margin: auto;
+    border: 4px solid rgb(70, 60, 60);
+}
+
+.header {
+    padding: 30px 48px 35px;
+    background-color: #f44336;
+    color: white;
+}
+
+h1 {
+    margin: 10px 0 6px;
+    text-align: center;
+    font-size: 28px;
+}
+
+.form {
+    display: flex;
+}
+
+.title {
+    width: 75%;
+    min-width: 0;
+    padding: 12px;
+    border: none;
+    font-size: 18px;
+}
+
+.form button {
+    width: 25%;
+    border: none;
+    background-color: #d9d9d9;
+    color: #555;
+    font: inherit;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.jop {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 54px;
+    padding: 10px 16px;
+    background-color: #eee;
+    font-size: 22px;
+}
+
+.jop:nth-child(odd) {
+    background-color: #f9f9f9;
+}
+
+.jop.done {
+    background-color: #888;
+    color: white;
+}
+
+.jop.done .jop-name {
+    text-decoration: line-through;
+}
+
+.jop input {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.jop-name {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+.jop button {
+    padding: 6px 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.edit {
+    background-color: #ddd;
+}
+
+.delete {
+    background-color: #f44336;
+    color: white;
+}
